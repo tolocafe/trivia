@@ -15,7 +15,7 @@ Package manager is bun. Use `bun` / `bunx`, never `npm`, `yarn`, `npx`.
 | Task                    | Command                                             |
 | ----------------------- | --------------------------------------------------- |
 | Dev server              | `bun start` (`bun ios` / `bun android` / `bun web`) |
-| Lint                    | `bun lint` (oxlint, type-aware)                     |
+| Lint                    | `bun lint` (type-aware, reads `.oxlintrc.json`)     |
 | Typecheck               | `bun typecheck` (bun check)                         |
 | Format                  | `bun format` / `bun format:check`                   |
 | Web production build    | `bun build:web` (outputs `dist/`)                   |

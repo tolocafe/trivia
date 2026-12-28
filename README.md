@@ -22,7 +22,7 @@ bun web       # Browser
 ## Code Quality
 
 ```bash
-bun lint      # Run oxlint
+bun lint      # Run bun lint
 bun typecheck # Run bun check
 bun format    # Format with oxfmt
 ```
